@@ -3,6 +3,7 @@ import SearchBar from './components/SearchBar'
 import WeatherCard from './components/WeatherCard'
 import { getWeather } from './services/weatherService'
 import './App.css'
+import WeatherDetails from './components/WeatherDetails'
 
 function App() {
 
@@ -43,7 +44,12 @@ function App() {
 
             {error && <p className="error">{error}</p>}
 
-            {!loading && weather && <WeatherCard weather={weather} />}
+            {!loading && weather && (
+                <>
+                    <WeatherCard weather={weather} />
+                    <WeatherDetails weather={weather} />
+                </>
+)}
 
         </div>
     )
