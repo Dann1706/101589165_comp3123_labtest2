@@ -1,4 +1,3 @@
-import { MapPin } from 'lucide-react'
 
 function WeatherCard( {weather} ){
 
@@ -8,9 +7,8 @@ function WeatherCard( {weather} ){
 
         <div className='weather-card'>
             <div className='location'>
-                <MapPin size={22}> 
-
-                </MapPin>
+                <span>📍</span>
+                
                 <h2>
                     {weather.name}, {weather.sys.country}
                 </h2>
@@ -18,7 +16,7 @@ function WeatherCard( {weather} ){
             </div>
 
             <img
-            src='iconUrl'
+            src={iconUrl}
             alt={weather.weather[0].description}
             className='weather-icon'>
             </img>
@@ -43,7 +41,9 @@ function WeatherCard( {weather} ){
                 <span>Low: {Math.round(weather.main.temp_min)}°C</span>
                 <span>High: {Math.round(weather.main.temp_max)}°C</span>
             </div>
-            
+
         </div>
     )
 }
+
+export default WeatherCard
