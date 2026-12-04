@@ -1,16 +1,110 @@
-# React + Vite
+# COMP3123 - Lab Test 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Student Name:** Daniel Alvarez  
+**Student ID:** 101589165  
+**Course:** COMP3123 - Full Stack Development I  
+**Institution:** George Brown College  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Weather Application
 
-## React Compiler
+A responsive React weather application that displays real-time
+weather information using the OpenWeatherMap API.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Links
 
-## Expanding the Oxlint configuration
+- GitHub: https://github.com/Dann1706/101589165_comp3123_labtest2
+- Live Application: INSERT_VERCEL_URL_HERE
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- Axios
+- RxJS Observables
+- OpenWeatherMap API
+- HTML5 and CSS3
+- Postman
+- Vercel
+
+## Features
+
+- Search weather information by city name
+- Default weather information for Toronto
+- Current temperature in Celsius
+- Dynamic weather icons
+- Weather conditions and descriptions
+- Feels-like temperature
+- Minimum and maximum temperatures
+- Humidity and atmospheric pressure
+- Wind speed and direction
+- Visibility and cloudiness
+- Loading and error handling
+- Responsive user interface
+
+## React Concepts
+
+- useState for state management
+- useEffect for API requests
+- Props for passing data between components
+- RxJS Observables for asynchronous data retrieval
+- Reusable React components
+- Conditional rendering
+
+## UI Design
+
+The application uses the Poppins font and a custom colour
+palette inspired by Color Hunt.
+
+| Colour | Hex Code |
+|---|---|
+| Ocean Blue | #218DAE |
+| Sky Blue | #2BBBD7 |
+| Soft Yellow | #FCE59A |
+| Sunshine Yellow | #FFD758 |
+
+## Installation
+
+1. Clone the GitHub repository.
+2. Run `npm install`.
+3. Create a `.env.local` file in the project root.
+4. Add your OpenWeatherMap API key:
+
+   `VITE_WEATHER_API_KEY=your_api_key`
+
+5. Run `npm run dev`.
+
+## Screenshots
+
+### 1. Toronto - Postman API Testing
+![Toronto Postman](screenshots/toronto-postman.png)
+
+### 2. Toronto - Weather Dashboard
+![Toronto Weather](screenshots/toronto-web.png)
+
+### 3. London - Postman API Testing
+![London Postman](screenshots/london-postman.png)
+
+### 4. London - Weather Dashboard
+![London Weather](screenshots/london-web.png)
+
+### 5. Invalid City - Postman API Testing
+![Invalid City Postman](screenshots/invalid-city-postman.png)
+
+### 6. Invalid City - Error Handling
+![Invalid City Weather](screenshots/invalid-web.png)
+
+
+## Testing
+
+The OpenWeatherMap API was tested using Postman.
+The application was tested with valid and invalid city names
+to verify weather retrieval and error handling.
+
+## Deployment
+
+The application was successfully built and deployed using
+Vercel. The live application was tested to verify its
+functionality.
